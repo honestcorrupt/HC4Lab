@@ -28,6 +28,7 @@ An intentionally vulnerable Android app built for hands-on mobile security resea
   <a href="#-features">Features</a> •
   <a href="#-lab-structure">Lab Structure</a> •
   <a href="#-getting-started">Getting Started</a> •
+  <a href="#-discussions">Discussions</a> •
   <a href="#-contributing">Contributing</a> •
   <a href="#-security--responsible-use">Security</a>
 </p>
@@ -89,14 +90,16 @@ Supports beginner, intermediate, advanced, and research-oriented learning.
 root@hc4lab:~# ls screenshots/
 ```
 
-Explore the app interface and training environment: **<img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 56 AM (1)" src="https://github.com/user-attachments/assets/962c4751-f455-45dc-9635-afdfbd4f0091" />
- /> <img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 56 AM (2)" src="https://github.com/user-attachments/assets/e49eb583-252e-4943-913b-b4b4a57957b5" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 56 AM" src="https://github.com/user-attachments/assets/5cdd7c54-463f-4d8b-8016-a442b4247113" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 57 AM (1)" src="https://github.com/user-attachments/assets/019200cb-5a6f-4386-a929-5dd1d9a968da" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 57 AM (2)" src="https://github.com/user-attachments/assets/3ccbd46b-4a7a-4e35-a1bb-951681fd891f" />
-<img width="720" height="1600" alt="WhatsApp Image 2026-11-19 at 6 22 57 AM" src="https://github.com/user-attachments/assets/5ec02691-9dae-48f8-9068-24fa5e231004" />
+Explore the app interface and training environment:
 
-**
+<p>
+  <img width="180" alt="HC4Lab Screenshot 1" src="https://github.com/user-attachments/assets/962c4751-f455-45dc-9635-afdfbd4f0091" />
+  <img width="180" alt="HC4Lab Screenshot 2" src="https://github.com/user-attachments/assets/e49eb583-252e-4943-913b-b4b4a57957b5" />
+  <img width="180" alt="HC4Lab Screenshot 3" src="https://github.com/user-attachments/assets/5cdd7c54-463f-4d8b-8016-a442b4247113" />
+  <img width="180" alt="HC4Lab Screenshot 4" src="https://github.com/user-attachments/assets/019200cb-5a6f-4386-a929-5dd1d9a968da" />
+  <img width="180" alt="HC4Lab Screenshot 5" src="https://github.com/user-attachments/assets/3ccbd46b-4a7a-4e35-a1bb-951681fd891f" />
+  <img width="180" alt="HC4Lab Screenshot 6" src="https://github.com/user-attachments/assets/5ec02691-9dae-48f8-9068-24fa5e231004" />
+</p>
 
 ---
 
@@ -172,6 +175,19 @@ adb install app/build/outputs/apk/debug/<apk-file-name>.apk
 - 🛡️ Application security learners
 
 Whether you're just starting out or sharpening your research skills, HC4Lab gives you a practical playground.
+
+---
+
+## 💬 Discussions
+
+```console
+root@hc4lab:~# ./open_discussions.sh
+```
+
+Have questions, ideas, or findings to share? Join the conversation:
+
+- 💬 [Discussion #1](https://github.com/honestcorrupt/HC4Lab/discussions/1)
+- 💬 [Discussion #2](https://github.com/honestcorrupt/HC4Lab/discussions/2)
 
 ---
 
