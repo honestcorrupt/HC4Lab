@@ -1,12 +1,12 @@
 <div align="center">
 
 ```
-██╗  ██╗ ██████╗██╗  ██╗██╗      █████╗ ██████╗
-██║  ██║██╔════╝██║  ██║██║     ██╔══██╗██╔══██╗
-███████║██║     ███████║██║     ███████║██████╔╝
-██╔══██║██║     ╚════██║██║     ██╔══██║██╔══██╗
-██║  ██║╚██████╗     ██║███████╗██║  ██║██████╔╝
-╚═╝  ╚═╝ ╚═════╝     ╚═╝╚══════╝╚═╝  ╚═╝╚═════╝
+████═╗    ████═╗  ████████████═╗████═╗    ████═╗████═╗            ██████████═╗  ████████████═╗
+████ ║    ████ ║████╔══════════╝████ ║    ████ ║████ ║          ████╔═════████═╗████╔═════████═╗
+██████████████ ║████ ║          ██████████████ ║████ ║          ██████████████ ║████████████╔══╝
+████╔═════████ ║████ ║          ╚═════════████ ║████ ║          ████╔═════████ ║████╔═════████═╗
+████ ║    ████ ║╚═████████████═╗          ████ ║██████████████═╗████ ║    ████ ║████████████╔══╝
+╚════╝    ╚════╝  ╚════════════╝          ╚════╝╚══════════════╝╚════╝    ╚════╝╚════════════╝
 ```
 
 ### `[ ANDROID SECURITY RESEARCH LAB ]`
@@ -24,18 +24,21 @@ An intentionally vulnerable Android app built for hands-on mobile security resea
 </p>
 
 <p>
-  <a href="#-about">About</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-lab-structure">Lab Structure</a> •
-  <a href="#-getting-started">Getting Started</a> •
-  <a href="#-discussions">Discussions</a> •
-  <a href="#-contributing">Contributing</a> •
-  <a href="#-security--responsible-use">Security</a>
+  <a href="#about">About</a> •
+  <a href="#features">Features</a> •
+  <a href="#lab-structure">Lab Structure</a> •
+  <a href="#screenshots">Screenshots</a> •
+  <a href="#getting-started">Getting Started</a> •
+  <a href="#discussions">Discussions</a> •
+  <a href="#contributing">Contributing</a> •
+  <a href="#security">Security</a>
 </p>
 
 </div>
 
 ---
+
+<a id="about"></a>
 
 ## 🖥️ `$ whoami`
 
@@ -50,6 +53,8 @@ Instead of only reading about mobile vulnerabilities, you get a real app to **ex
 > 💀 *Learn by examining vulnerable implementations, understanding their behavior, and investigating how they can be fixed.*
 
 ---
+
+<a id="features"></a>
 
 ## ⚡ Features
 
@@ -66,6 +71,8 @@ root@hc4lab:~# ./list_features.sh
 - 🤝 **Open to contributions** from the security community
 
 ---
+
+<a id="lab-structure"></a>
 
 ## 🧩 Lab Structure
 
@@ -84,6 +91,8 @@ Supports beginner, intermediate, advanced, and research-oriented learning.
 
 ---
 
+<a id="screenshots"></a>
+
 ## 📸 Screenshots
 
 ```console
@@ -92,7 +101,7 @@ root@hc4lab:~# ls screenshots/
 
 Explore the app interface and training environment:
 
-<p>
+<p align="center">
   <img width="180" alt="HC4Lab Screenshot 1" src="https://github.com/user-attachments/assets/962c4751-f455-45dc-9635-afdfbd4f0091" />
   <img width="180" alt="HC4Lab Screenshot 2" src="https://github.com/user-attachments/assets/e49eb583-252e-4943-913b-b4b4a57957b5" />
   <img width="180" alt="HC4Lab Screenshot 3" src="https://github.com/user-attachments/assets/5cdd7c54-463f-4d8b-8016-a442b4247113" />
@@ -102,6 +111,8 @@ Explore the app interface and training environment:
 </p>
 
 ---
+
+<a id="getting-started"></a>
 
 ## ⚙️ Getting Started
 
@@ -178,6 +189,8 @@ Whether you're just starting out or sharpening your research skills, HC4Lab give
 
 ---
 
+<a id="discussions"></a>
+
 ## 💬 Discussions
 
 ```console
@@ -190,6 +203,8 @@ Have questions, ideas, or findings to share? Join the conversation:
 - 💬 [Discussion #2](https://github.com/honestcorrupt/HC4Lab/discussions/2)
 
 ---
+
+<a id="contributing"></a>
 
 ## 🤝 Contributing
 
@@ -209,6 +224,8 @@ Researchers and developers are welcome. Ways to help:
 Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before submitting.
 
 ---
+
+<a id="security"></a>
 
 ## 🛡️ Security & Responsible Use
 
